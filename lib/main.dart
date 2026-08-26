@@ -5,13 +5,8 @@ import 'package:islami/ui/onboarding/screen_onboarding.dart';
 import 'package:islami/ui/sura_details/screen/sura_details_screen.dart';
 import 'package:islami/core/remote/local/prefs_manager.dart';
 import 'package:islami/core/resources/routes_manager.dart';
-import 'package:islami/ui/hadeth_details/screen/hadeth_details_screen.dart';
-import 'package:islami/ui/home/screen/home_screen.dart';
-import 'package:islami/ui/onboarding/screen_onboarding.dart';
-import 'package:islami/ui/sura_details/screen/sura_details_screen.dart';
 
-import 'core/remote/local/prefs_manager.dart';
-import 'core/resources/routes_manager.dart';
+
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

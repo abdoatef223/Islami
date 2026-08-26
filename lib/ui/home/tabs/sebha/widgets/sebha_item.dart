@@ -4,9 +4,6 @@ import 'package:islami/core/resources/assets_manager.dart';
 import 'package:islami/core/resources/colors_manager.dart';
 import 'package:islami/model/sebha_model.dart';
 
-import '../../../../../core/resources/assets_manager.dart';
-import '../../../../../core/resources/colors_manager.dart';
-import '../../../../../model/sebha_model.dart';
 
 class SebhaItem extends StatefulWidget {
   const SebhaItem({super.key});

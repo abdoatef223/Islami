@@ -5,9 +5,6 @@ import 'package:islami/core/resources/colors_manager.dart';
 import 'package:islami/ui/home/screen/home_screen.dart';
 
 import '../../core/remote/local/prefs_manager.dart';
-import '../../core/resources/assets_manager.dart';
-import '../../core/resources/colors_manager.dart';
-import '../home/screen/home_screen.dart';
 
 class ScreenOnboarding extends StatefulWidget {
 

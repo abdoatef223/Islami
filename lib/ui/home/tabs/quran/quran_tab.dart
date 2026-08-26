@@ -6,13 +6,7 @@ import 'package:islami/core/resources/assets_manager.dart';
 import 'package:islami/core/resources/colors_manager.dart';
 import 'package:islami/core/resources/strings_manager.dart';
 import 'package:islami/model/sura_model.dart';
-import 'package:islami/ui/home/tabs/quran/widgets/most_recent_item.dart';
-import 'package:islami/ui/home/tabs/quran/widgets/sura_item.dart';
 
-import '../../../../core/resources/assets_manager.dart';
-import '../../../../core/resources/colors_manager.dart';
-import '../../../../core/resources/strings_manager.dart';
-import '../../../../model/sura_model.dart';
 
 class QuranTab extends StatelessWidget {
   const QuranTab({super.key});

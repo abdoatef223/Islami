@@ -2,10 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:islami/ui/home/tabs/sebha/widgets/sebha_item.dart';
 import 'package:islami/core/resources/assets_manager.dart';
 import 'package:islami/core/resources/colors_manager.dart';
-import 'package:islami/ui/home/tabs/sebha/widgets/sebha_item.dart';
 
-import '../../../../core/resources/assets_manager.dart';
-import '../../../../core/resources/colors_manager.dart';
 
 class SebhaTab extends StatelessWidget {
   const SebhaTab({super.key});

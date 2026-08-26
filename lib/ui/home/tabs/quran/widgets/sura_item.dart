@@ -1,13 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:islami_/core/resources/assets_manager.dart';
-import 'package:islami_/core/resources/colors_manager.dart';
-import 'package:islami_/core/resources/routes_manager.dart';
-import 'package:islami_/model/sura_model.dart';
+import 'package:islami/core/resources/assets_manager.dart';
+import 'package:islami/core/resources/colors_manager.dart';
+import 'package:islami/core/resources/routes_manager.dart';
+import 'package:islami/model/sura_model.dart';
 
-import '../../../../../core/resources/colors_manager.dart';
-import '../../../../../core/resources/routes_manager.dart';
-import '../../../../../model/sura_model.dart';
 
 class SuraItem extends StatelessWidget {
   SuraModel sura;

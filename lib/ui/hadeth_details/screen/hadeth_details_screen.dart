@@ -3,7 +3,6 @@ import 'package:islami/model/hadeth_model.dart';
 
 import '../../../core/resources/assets_manager.dart';
 import '../../../core/resources/colors_manager.dart';
-import '../../../model/hadeth_model.dart';
 
 class HadethDetailsScreen extends StatelessWidget {
   const HadethDetailsScreen({super.key});

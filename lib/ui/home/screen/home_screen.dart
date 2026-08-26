@@ -9,12 +9,6 @@ import 'package:islami/ui/home/tabs/radio/radio_tab.dart';
 import 'package:islami/ui/home/tabs/sebha/sebha_tab.dart';
 import 'package:islami/ui/home/tabs/time/time_tab.dart';
 
-import '../../../core/resources/colors_manager.dart';
-import '../tabs/hadeth/hadeth_tab.dart';
-import '../tabs/quran/quran_tab.dart';
-import '../tabs/radio/radio_tab.dart';
-import '../tabs/sebha/sebha_tab.dart';
-import '../tabs/time/time_tab.dart';
 
 class HomeScreen extends StatefulWidget {
 
